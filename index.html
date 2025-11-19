@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Signup</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    </head>
+    <body class="flex justify-center bg-[#36013f]">
+
+        <div class="container">
+            <form action
+                class="mt-40 p-5 w-[400px] rounded-lg bg-white shadow-xl">
+
+                <h1 class="title text-[26px] font-semibold">Create a new
+                    account</h1>
+
+                <!-- USERNAME -->
+                <div class="form-group mt-5 relative">
+                    <label for="username"
+                        class="form-label text-[#36013f] font-semibold text-sm">Username</label>
+                    <input type="text" name="username" id="username"
+                        placeholder="Username..."
+                        class="w-full px-2 py-2 rounded border border-gray-300 outline-none mt-1" />
+
+                    <i
+                        class="fa-solid fa-check success-icon text-green-600 absolute right-2 top-[42px] hidden"></i>
+                    <i
+                        class="fa-solid fa-circle-xmark error-icon text-red-600 absolute right-2 top-[42px] hidden"></i>
+
+                    <span class="text-sm"></span>
+                </div>
+
+                <!-- EMAIL -->
+                <div class="form-group mt-5 relative">
+                    <label for="email"
+                        class="form-label text-[#36013f] font-semibold text-sm">Email</label>
+                    <input type="email" name="email" id="email"
+                        placeholder="Email..."
+                        class="w-full px-2 py-2 rounded border border-gray-300 outline-none mt-1" />
+
+                    <i
+                        class="fa-solid fa-check success-icon text-green-600 absolute right-2 top-[42px] hidden"></i>
+                    <i
+                        class="fa-solid fa-circle-xmark error-icon text-red-600 absolute right-2 top-[42px] hidden"></i>
+                    <span class="text-sm"></span>
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="form-group mt-5 relative">
+                    <label for="password"
+                        class="form-label text-[#36013f] font-semibold text-sm">Password</label>
+                    <input type="password" name="password" id="password"
+                        placeholder="Password..."
+                        class="w-full px-2 py-2 rounded border border-gray-300 outline-none mt-1" />
+
+                    <i
+                        class="fa-solid fa-check success-icon text-green-600 absolute right-2 top-[42px] hidden"></i>
+                    <i
+                        class="fa-solid fa-circle-xmark error-icon text-red-600 absolute right-2 top-[42px] hidden"></i>
+                    <span class="text-sm"></span>
+                </div>
+
+                <!-- CONFIRM PASSWORD -->
+                <div class="form-group mt-5 relative">
+                    <label for="confirm_password"
+                        class="form-label text-[#36013f] font-semibold text-sm">
+                        Confirm password
+                    </label>
+                    <input type="password" name="confirm_password"
+                        id="confirm_password" placeholder="Confirm Password..."
+                        class="w-full px-2 py-2 rounded border border-gray-300 outline-none mt-1" />
+
+                    <i
+                        class="fa-solid fa-check success-icon text-green-600 absolute right-2 top-[42px] hidden"></i>
+                    <i
+                        class="fa-solid fa-circle-xmark error-icon text-red-600 absolute right-2 top-[42px] hidden"></i>
+                    <span class="text-sm"></span>
+                </div>
+
+                <button type="submit"
+                    class="btn w-full h-10 mt-8 rounded-xl bg-[#36013f] text-white font-semibold transition hover:bg-[rgba(237,221,83,1)]">
+                    Create Account
+                </button>
+            </form>
+        </div>
+        <script>
+    tailwind.config = {
+        plugins: [
+            function ({ addComponents }) {
+                addComponents({
+                    '.form-group.error input': {
+                        borderColor: 'red',
+                        borderWidth: '2px'
+                    },
+                    '.form-group.error span': {
+                        color: 'red'
+                    }
+                })
+            }
+        ]
+    }
+</script>
+
+        <script src="./main.js"></script>
+    </body>
+</html>
